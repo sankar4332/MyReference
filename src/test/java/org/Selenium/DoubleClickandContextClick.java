@@ -32,6 +32,7 @@ public class DoubleClickandContextClick {
 		ac.contextClick(Rightclick).perform();
 		ac.keyDown(Keys.ARROW_DOWN).keyDown(Keys.ARROW_DOWN).keyUp(Keys.ARROW_DOWN).perform();
 		ac.keyDown(Keys.ENTER).keyUp(Keys.ENTER).perform();
+		system.out.println("Button clicked");
 		Alert at = driver.switchTo().alert();
 		at.accept();
 		
